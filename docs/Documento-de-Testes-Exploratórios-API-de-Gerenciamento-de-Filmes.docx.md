@@ -1,0 +1,1 @@
+[Documento_de_Testes_Exploratórios_API_de_Gerenciamento_de_Fi.docx](uploads/8a45dffc5aeed23a8842c08954080f8c/Documento_de_Testes_Exploratórios_API_de_Gerenciamento_de_Fi.docx)
